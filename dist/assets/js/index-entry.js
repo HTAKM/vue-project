@@ -253,7 +253,7 @@ function render$4(_ctx, _cache, $props, $setup, $data, $options) {
       default: withCtx(() => [
         createBaseVNode("div", _hoisted_2$3, [
           createBaseVNode("div", _hoisted_3$3, [
-            _cache[2] || (_cache[2] = createBaseVNode("p", null, " I am HU. You can also call me Henry or HTAKM. I an currently working as a software engineer in Winley. I was a former undergraduate student at the Hong Kong University of Science and Technology, majoring in Computer Science (with Extended Major in Artificial Intelligence) and minoring in Data Science and Technology. ", -1)),
+            _cache[2] || (_cache[2] = createBaseVNode("p", null, " I am HU. You can also call me Henry or HTAKM. I an currently working as a software engineer in Winley. I was a former undergraduate student at the Hong Kong University of Science and Technology, majoring in Computer Science (with Extended Major in Artificial Intelligence) and in Data Science and Technology. ", -1)),
             _cache[3] || (_cache[3] = createBaseVNode("p", null, " In this website, you can find some information about me, as well as the notes I made throughout my academic journey and some related links. You can click on the following links to find what you want. ", -1)),
             createBaseVNode("ul", null, [
               createBaseVNode("li", null, [
@@ -766,7 +766,7 @@ function render$3(_ctx, _cache, $props, $setup, $data, $options) {
           createBaseVNode("div", { class: "description" }, [
             createBaseVNode("p", null, [
               createTextVNode("Email: "),
-              createBaseVNode("a", { href: "mailto:yhkwokae@connect.ust.hk" }, "yhkwokae@connect.ust.hk")
+              createBaseVNode("a", { href: "mailto:hu.htakm@alumni.ust.hk" }, "hu.htakm@alumni.ust.hk")
             ])
           ])
         ], -1)
